@@ -1,1 +1,143 @@
-/* Shared character-site stylesheet. Implementation pending for Week 8. */
+/*Joyful Jenny shared stylesheet: one calm, readable look for all three pages. */
+/*Border-box makes padding stay inside the width we choose. */
+• {
+  box-sizing: border-box;
+}
+/*Body sets the page font, spacing, text color, and warm background. */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #2f2418;
+  background: #fff7e6;
+}
+/*Header, main, and footer share the same centered reading width. */
+header,
+main,
+footer {
+  width: min(92%, 880px);
+  margin: 0 auto;
+}
+/*Header holds the site name and navigation at the top of every page. */
+header {
+  padding: 24px 0 12px;
+  border-bottom: 3px solid #f2b705;
+}
+/*The site name is larger and bold so visitors know where they are. */
+header p {
+  margin: 0 0 12px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #7a3b00;
+}
+/*Navigation uses flexbox so links can wrap on a narrow phone screen. */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+/*Links use a dark warm color so they are readable on the light background. */
+nav a,
+main a {
+  color: #7a3b00;
+  font-weight: bold;
+}
+/*Navigation links look like soft buttons, but they are still real links. */
+nav a {
+  padding: 8px 12px;
+  border: 2px solid #f2b705;
+  border-radius: 999px;
+  background: #ffffff;
+  text-decoration: none;
+}
+/*Hover and focus show the visitor which navigation link is active. */
+nav a:hover,
+nav a:focus {
+  background: #ffe9a8;
+}
+/*Main gets breathing room above and below the page content. */
+main {
+  padding: 28px 0;
+}
+/*The main heading is large, clear, and close to the content below it. */
+h1 {
+  margin-top: 0;
+  font-size: 2.4rem;
+  line-height: 1.15;
+  color: #7a3b00;
+}
+/*Section headings use the same warm color as the main heading. */
+h2 {
+  color: #7a3b00;
+}
+/*Sections look like gentle cards so each idea is easy to find. */
+section {
+  margin: 24px 0;
+  padding: 20px;
+  border: 2px solid #f2d492;
+  border-radius: 16px;
+  background: #ffffff;
+}
+/*The form is a card with even spacing between labels, inputs, and button. */
+form {
+  display: grid;
+  gap: 10px;
+  margin: 24px 0;
+  padding: 20px;
+  border: 2px solid #f2d492;
+  border-radius: 16px;
+  background: #ffffff;
+}
+/*Labels are bold so the visitor knows what each input is asking. */
+label {
+  font-weight: bold;
+}
+/*Inputs stretch full width and use large padding for easier typing. */
+input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #c98a2d;
+  border-radius: 10px;
+  font: inherent;
+}
+
+/* The search button is bright and rounded so the main actionis easy to see. */
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: bold;
+  color: #2f2418;
+  background: #f2b705;
+  cursor: pointer;
+}
+
+/* Hover and focus lighten the button so keyboard and mouse users get feedback. */
+button:hover,
+button:focus {
+  background: #ffd84d;
+}
+
+/* Mission results are spaced cards instead of a plain bullet list. */
+#mission-list {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each mission card has a gold left edge so results are easy to scan. */
+#mission-list li {
+  padding: 16px;
+  border-left: 6px solid #f2b705;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+/* Footer closes the page with creator credit and a matching gold line. */
+footer {
+  padding: 20px 0 32px;
+  border-top: 3px solid #f2b705;
+  color: #5c4630;
+}

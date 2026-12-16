@@ -1,12 +1,67 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character interaction — pending</title>
-</head>
-<body>
-  <h1>Character Activity/Mission Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joyful Jenny | Mission Finder</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Header holds the site name and the shared navigation. -->
+    <header>
+      <p>Joyful Jenny</p>
+
+      <!-- Navigation links to the three capstone pages. -->
+      <nav aria-label="Main navigation">
+        <a href="./index.html">Profile</a>
+        <a href="./story.html">Story and gallery</a>
+        <a href="./interactive.html">Mission Finder</a>
+      </nav>
+    </header>
+
+    <!-- Main holds the Mission Finder form and results. -->
+    <main>
+      <h1>Mission Finder</h1>
+      <p>
+        Choose a fictional nickname, search by mission title, and find one tiny
+        joyful mission for today.
+      </p>
+
+      <!-- The form uses novalidate so JavaScript can give helpful feedback itself. -->
+      <form id="search-form" novalidate>
+        <label for="nickname-input">Fictional nickname</label>
+        <input
+          id="nickname-input"
+          name="nickname"
+          type="text"
+          autocomplete="off"
+        />
+
+        <label for="search-input">Search mission titles</label>
+        <input
+          id="search-input"
+          name="search"
+          type="search"
+          autocomplete="off"
+        />
+
+        <button type="submit">Search missions</button>
+      </form>
+
+      <!-- Greeting and feedback tell the visitor what happened after searching. -->
+      <p id="greeting" aria-live="polite"></p>
+      <p id="feedback" aria-live="polite"></p>
+      <p id="result-count" aria-live="polite"></p>
+
+      <!-- JavaScript will render matching missions into this list. -->
+      <ul id="mission-list"></ul>
+    </main>
+
+    <!-- Footer closes the page with creator credit. -->
+    <footer>
+      <p>Created by Ginny Saucier.</p>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
 </html>
