@@ -10,7 +10,7 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 - Actual public repository root URL: `https://github.com/irishcajun75/level1-capstone`
 - Character/site title: Joyful Jenny
 - Existing character with credits / original character: created by Ginny Saucier
-- Intended visitor and purpose: The intended visitor and purpose is women learning out loud who want one tiny joyful mission through joy, movement, and coding.
+- Intended visitor and purpose: The intended visitor and purpose is people learning out loud who want one tiny joyful mission through joy, movement, and coding.
 - Current status: preparation; implementation pending
 
 ## Keep the two assignments separate
