@@ -11,7 +11,11 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 - Character/site title: Joyful Jenny
 - Existing character with credits / original character: created by Ginny Saucier
 - Intended visitor and purpose: The intended visitor and purpose is people learning out loud who want one tiny joyful mission through joy, movement, and coding.
-- Current status: preparation; implementation pending
+- Current status: final capstone complete and deployed for week 8 presentation
+- Live GitHub Pages URL: https://irishcajun75.github.io/level1-capstone/
+- How to run: Open the live URL above, or open index.html with VS Code Live Server.
+- How to Use: Visit Profile, Story and gallery, and Mission Finder, then enter a fictional nickname and search mission titles.
+- Tested Commit: 46cfb3e
 
 ## Keep the two assignments separate
 
