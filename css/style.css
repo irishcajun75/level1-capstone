@@ -141,3 +141,21 @@ footer {
   border-top: 3px solid #f2b705;
   color: #5c4630;
 }
+
+/* Keep profile photo from taking over the page. */
+figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+}
+
+figure {
+  max-width: 420px;
+  margin: 1rem 0;
+}
+
+figcaption {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
