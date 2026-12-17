@@ -4,7 +4,17 @@
 
 - Character/site: Joyful Jenny, an original fictional character created by Ginny Saucier.
 - Planned three titles: Joyful Sunrise Walk, Joyful Code Line, and Joyful Dance Break.
-- Execution status: **Not built / planned**. Actual observations will be recorded in Week 8.
+
+## Actual Week 8 results
+
+- Tested commit: 6d5d6b8
+- Initial Mission Finder page showed all three missions, count 3, and no personalized greeting.
+- Nickname Jenny with query code showed Hello, Jenny, Joyful Code Line only, and count 1.
+- Nickname Jenny with query joyful showed all three missions and count 3.
+- Nickname Jenny with query zzz showed no missions, count 0, and recovery feedback.
+- Empty nickname with query code showed helpful feedback, cleared the greeting, restored all three missions, and count 3.
+- Empty query after filtering restored all three missions and count 3.
+- Live GitHub Pages URL opened the deployed Joyful Jenny site
 - My one-match query and title/count: Query `code` returns Joyful Code Line, count 1.
 - My multiple-match query and titles/count: Query `joyful` returns Joyful Sunrise Walk, Joyful Code Line, and Joyful Dance Break, count 3.
 - My no-match query: Query `zzz` returns no missions, count 0.
