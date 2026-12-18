@@ -7,7 +7,7 @@
 - Site title and fictional character: Joyful Jenny
 - Character is original / existing; source and planned credit if existing: created by Ginny Saucier
 - Intended visitor and problem/interest: a person who is learning out loud, who feels stuck, wants one tiny joyful mission to finish today.
-- User story (“As a ..., I want ..., so that ...”): As a woman learning out loud, I want to find one joyful mission so I can move, learn, and feel progress today.
+- User story (“As a ..., I want ..., so that ...”): As a person learning out loud, I want to find one joyful mission so I can move, learn, and feel progress today.
 - MVP — the smallest useful version: a three-page website with shared navigation, a Joyful Jenny profile, a Joyful Jenny story, and a Mission Finder form that searches 3 fictional missions by title.
 - What I will postpone/exclude: I will postpone accounts, login, API calls, browser storage, a backend server, payments, frameworks, new packages, extra pages, gallery expansion and the Clear button until the required Mission Finder works and passes tests.
 

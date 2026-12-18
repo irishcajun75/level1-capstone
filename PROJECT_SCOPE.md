@@ -2,7 +2,7 @@
 
 ## User and problem
 
-The intended visitor is a woman learning out loud who wants one tiny joyful mission through joy, movement, and coding.
+The intended visitor is a person learning out loud who wants one tiny joyful mission through joy, movement, and coding.
 
 ## MVP
 
